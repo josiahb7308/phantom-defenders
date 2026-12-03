@@ -2,6 +2,21 @@
 
 A dated record of what changed each day. The game itself lives in a Roblox place (scripts are not in this repo), so this log and `tools/` are the public record of the work.
 
+## 2026-12-03 (second session)
+- **Every Realm now has real props:** generated meshes replaced the block-built set pieces in all 15 arenas and their 2v2 copies. Examples: Greed's columns, monuments and floating coins; Envy's mirrors; Sloth's clouds, pillows and curtains; Wrath's forge pillars, obsidian spikes and lava rocks; Lust's disco ball, drapes and champagne towers; Gluttony's cakes and cloches; Abyss's broken columns and void crystals; Time's brass floor gears and pendulums; Doubt's gothic doorways; Tides' coral pillars; Dominion's marble columns and golden throne; Carnival's circus tents and balloons; Echoes' speaker stacks; Archipelago's palms and lighthouse. Every Realm also got new corner monuments.
+  - Eight Realms are built fresh when a server starts, so a new server script (`PalaceDress`) swaps their props as soon as each arena is ready. The other seven were changed in the saved place.
+  - Old parts are hidden, not deleted, and keep their collisions. Placement, paths and stats are unchanged.
+  - Tested by a bot run on every Realm: placements work, fiends stay on the road, and frame time didn't change.
+- **Lobby:** the Hideaway's potted plants and chandeliers are meshes now, and the parkour start gate is a wrought-iron arch. Seats, the bar and the parkour platforms are untouched.
+- **Bloons-style depth, still switched off:**
+  - **Forks:** 12 more phantoms have forks (25 in all). The new ones change how a tower attacks (bounces, pierce lines, extra targets, marks, echoes, knockback, a haste aura), not just its numbers.
+  - **Roles:** 10 more Epics have roles (20 in all).
+  - **Where you see them:** the tower panel shows a tower's role and path, and the phantom page in the Hideout and Market has a new ROLE & PATH section.
+  - **Trait tags:** fiends with a trait get a small tag over their head (▣ PLATED, ◐ VEILED, ✣ SPLITTER, » SWIFT). Hovering one tells you what beats it.
+  - **Balance with it switched on:** the starter deck won Pride Normal, and a mid deck won Greed and Wrath Normal. No walls, maybe a little gentle. No numbers changed.
+- **Not changed on purpose:** the Common towers' silhouettes. Every phantom already has a hand-made Blender model in one shared style, so generated meshes would clash with it. A Blender pass after launch is the better route.
+- **Verified before publishing:** a full Pride Normal match with the three starter phantoms (won 20/20, boss interrogated and recruited, report, back to the lobby) with a clean console. Saved as version 588 and published.
+
 ## 2026-12-03
 - **Small UI fixes:** the Gate's "THREAT" label is no longer cut to "THREA". The long SHADOW SOVEREIGN row in the Realm Scout no longer touches its chips. The Hideaway music panel hides while a menu is open. On small desktop windows the tutorial coach card moves out of the way of START NOW and DEPLOY. The solo READY UP needed no change: the current code never shows it to a solo player. Checked on a normal desktop window, a 680×480 window and the iPhone 7 emulator.
 - **Hard Gluttony, wave 5:** a careful test player (Ice towers, Strong targeting, all items, gun on the Gold Golem) still lost 2 of 2 runs there, so on Hard Gluttony **wave 5 only** the Gold Golem now leaks 7 hearts instead of 10. Later Golems and Easy/Normal are unchanged. With the change the bot passed wave 5 twice.
