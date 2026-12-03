@@ -2,6 +2,25 @@
 
 A dated record of what changed each day. The game itself lives in a Roblox place (scripts are not in this repo), so this log and `tools/` are the public record of the work.
 
+## 2026-12-03
+- **Small UI fixes:** the Gate's "THREAT" label is no longer cut to "THREA". The long SHADOW SOVEREIGN row in the Realm Scout no longer touches its chips. The Hideaway music panel hides while a menu is open. On small desktop windows the tutorial coach card moves out of the way of START NOW and DEPLOY. The solo READY UP needed no change: the current code never shows it to a solo player. Checked on a normal desktop window, a 680×480 window and the iPhone 7 emulator.
+- **Hard Gluttony, wave 5:** a careful test player (Ice towers, Strong targeting, all items, gun on the Gold Golem) still lost 2 of 2 runs there, so on Hard Gluttony **wave 5 only** the Gold Golem now leaks 7 hearts instead of 10. Later Golems and Easy/Normal are unchanged. With the change the bot passed wave 5 twice.
+- **Towers look stronger as they evolve:** each tower's pedestal glow takes its element's colour. Stage 2 pulses with a few element sparks; stage 3 adds a turning ring; stage 4 adds a second ring and a halo. Client-side and visual only, skipped for heroes and NOCTURNE, and it switches itself down on low graphics.
+- **New props:**
+  - Pride: generated meshes replaced the block-built chandeliers, braziers and knight statues.
+  - Greed: gold-ingot pyramids replaced the brown bricks.
+  - Lobby: gold velvet-rope posts, iron braziers at the Palace Gate, and real crates, barrels and sandbags at the Armory and Black Market.
+  - The old parts are hidden, not deleted; collisions, placement and paths are unchanged.
+- **Combat effects:** element-coloured shock rings when you place a tower, a sparkle fountain on upgrades, a small soul wisp on kills, and a boss entrance at last (red shock rings, smoke, a red flash). All capped, client-side, and no frame-time cost measured at 4x late waves.
+- **Bloons-style depth, still switched off:**
+  - Plated armour takes 30% damage instead of 40%.
+  - The NEXT WAVE card names the trait a wave can bring and how to answer it.
+  - Veiled fiends get a shimmering outline instead of turning see-through.
+  - **Evolution forks:** 13 phantoms (the 3 starters and the 10 most used) offer an A/B choice when they awaken. The pick is saved per phantom copy in a new optional `fork` field (old saves are unaffected).
+  - **Role-changing rares:** SEER, SIEGE, WARDEN, GAMBLER and CONDUCTOR for 10 rares.
+  - Tested with the switch on (Pride with the fork phantoms; Wrath with a strong deck, won 15/20). Tested with it off: no traits, no fork effects, no new remote.
+- **Verified before publishing:** a full Pride Normal match with the three starter phantoms (won 2/20, boss interrogated and recruited, report, back to the lobby) with a clean console. Saved as version 564 and published.
+
 ## 2026-12-02
 - **Renames applied:** every approved name and term from the October proposal is now in the game (display text only, so saves are untouched). A new `DisplayNames` module rewrites tower names, evolution forms, spell names and element labels (Psy, Nuke and Bless are now Mind, Atomic and Holy). The loading screen says PHANTOM DEFENDERS. The CALLINGCARD code is retired; MIDNIGHTNOTE gives the same reward, and anyone who used the old code can't claim both. Checked by scanning every script and every text in the place, then playing the lobby, a run with an evolution, the interrogation, the report and every shop window.
 - **Phones:** two passes with Studio's device emulator (iPhone 7, a small Android, a tablet). Bigger buttons in the HUD (speed, START NOW, items), a tutorial coach card that no longer covers the button it asks you to tap, roomier interrogation choices, a report whose rows no longer overlap, and text that shrinks to fit. A new guard switches off Studio test settings in live servers: one ("force phone layout") had been saved in the place by mistake.
