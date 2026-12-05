@@ -2,6 +2,23 @@
 
 A dated record of what changed each day. The game itself lives in a Roblox place (scripts are not in this repo), so this log and `tools/` are the public record of the work.
 
+## 2026-12-05
+- **Faster, clearer first minutes:** the Awakening now ends with START TRAINING (or SKIP TRAINING), so new players go straight into the training round with no walk to the guide. The welcome talk is 2 lines and no longer plays hidden behind the Awakening. NEXT UP and the training report point at the first real battle (Pride) instead of the daily reward.
+  - Measured on a fresh save, smallest phone size: the first tower is placed 15 s after the Awakening (was 57 s), and the first real run starts at 2.6 min (was 9.3 min).
+- **Stations unlock as you play:** new players start with the Realm Gate, Hideout, Fortune Rolls, daily rewards, help and codes. Clearing Pride opens the Black Market, Armory, Quests, Challenges, Realm Scout and Practice Range; clearing Greed opens the Fusion Room, Team board, Rival battles, Build codes and Bonds. Locked stations show a padlock and one line ("Clear the Realm of GREED to unlock"). Unlocks come from the Realms a player has already cleared, so existing players see everything and no save field was added. Playing with friends is never locked.
+- **One name for one thing:** the playable character is a THIEF everywhere (it was "Partner", "Crew member" and "Thief"). ¥ now always means in-battle yen, and Treasure is always written as a word. Lobby prompts no longer use old names (Palace Gate, Shadow Market, Velvet Room).
+- **A helping hand after losses:** after 2 losses in a row on the same Realm and difficulty, the report suggests one fix with a GO button: the element the boss or the fiends are weak to (with a phantom you own), or "Try EASY" (GO starts the same Realm on Easy). The very first loss gets a friendly line instead of a stats card.
+- **One-line station hints:** the first time each window opens, one line says what it's for.
+- **Smaller fixes:** MENU and TOOLS no longer overlap, and TOOLS stays on screen on small phones. The boss-down banner no longer says "press E" on phones. Achievement toasts wait until you're back in the lobby. No RUN IT BACK button after the training round.
+- **Analytics:** new first-session events (Awakening done, training finished or skipped, first roll, first tower in a real run, first run won or lost, each station unlock, first Greed clear). No player names in event data.
+- **Update 1, "COUNTER FIENDS" (built, still switched off):**
+  - Play-tested with the switch on. The starter deck lost no hearts to the new fiend types on Pride Normal. On Wrath Normal's big armoured wave, a deck with no answer lost 9 hearts and a deck with one lost 0. Numbers left as they are.
+  - New: a short card the first time you meet each fiend type (what it is and what beats it), and the first path choice explains itself in one line.
+  - 7 more phantoms have A/B paths (32 in all), including the Commons new players own. 10 paths were tested from the real choice card through a run.
+  - Player notes, the title tag and the exact steps to switch it on are in `design/update1-notes.md`.
+- **Fixed on the way:** a comment in the settings line had swallowed two Update 1 numbers (no effect in play, since the same defaults applied).
+- **Verified before publishing:** a full Pride Normal match with the three starter phantoms and no god mode (won 17/20, boss interrogated, report, back to the lobby) with a clean console. Saved as version 611 and published.
+
 ## 2026-12-03 (second session)
 - **Every Realm now has real props:** generated meshes replaced the block-built set pieces in all 15 arenas and their 2v2 copies. Examples: Greed's columns, monuments and floating coins; Envy's mirrors; Sloth's clouds, pillows and curtains; Wrath's forge pillars, obsidian spikes and lava rocks; Lust's disco ball, drapes and champagne towers; Gluttony's cakes and cloches; Abyss's broken columns and void crystals; Time's brass floor gears and pendulums; Doubt's gothic doorways; Tides' coral pillars; Dominion's marble columns and golden throne; Carnival's circus tents and balloons; Echoes' speaker stacks; Archipelago's palms and lighthouse. Every Realm also got new corner monuments.
   - Eight Realms are built fresh when a server starts, so a new server script (`PalaceDress`) swaps their props as soon as each arena is ready. The other seven were changed in the saved place.
