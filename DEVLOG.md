@@ -2,6 +2,17 @@
 
 A dated record of what changed each day. The game itself lives in a Roblox place (scripts are not in this repo), so this log and `tools/` are the public record of the work.
 
+## 2026-12-06
+- **A new in-battle HUD, laid out by importance:** hearts, wave and NEXT WAVE are together in one angled panel top-left (the hearts bar shakes and flashes when fiends get through); speed, settings and leave sit in one row top-right; your yen is right next to your deck cards, with items and gun in one strip above them; Overdrive, the hero and the thief skill sit together bottom-right, and whatever is ready glows gold. Small messages (hero unlocks, tips, quests) slide in on a side rail instead of landing in the middle of the battlefield. The upgrade panel slides in with an angled cut, with bigger paths and the chosen path highlighted.
+  - Tested in a busy 4x wave on desktop and on the smallest phone: overlapping boxes on the phone went from 26 to 0. The training coach still points at the right buttons.
+- **A title screen:** PHANTOM DEFENDERS over a slow drift round the city, with your lead phantom posed beside it. PLAY (gold), SETTINGS, WHAT'S NEW and CREDITS. It's skipped when you arrive from a teleport or follow a friend. For a brand-new player, PLAY opens the Awakening at once.
+- **Lobby HUD:** the currencies are grouped in one column, and REWARDS READY is its own gold pill that opens your achievements (this also fixes phones having no way to claim them). Every phone lobby button is at least 44 px.
+- **Every menu has its own look:** each window now sits on its own diagonal red/black/white backdrop with a one-line prompt ("Who's on the job tonight?", "Everything has a price."). Selected rows get a gold edge. Fortune Rolls deal the cards face down and flip them one by one, and rarer pulls shake first. Daily rewards climb like stairs, with today in gold and taken days stamped. The interrogation answers are tilted tags you pick from, and every CLAIM button is gold. The loading screen and the results screen got the same treatment.
+- **One shared style:** one shared UI kit sets two fonts, two outline thicknesses, one spacing scale, button hover/press with a light sweep, a staggered snap-in, and rewards that fly to their counter. Stray fonts, outlines and colours across the game were brought in line.
+- **In the arena:** crisp outlines on the placement ghost and range rings, fiend health bars with a white "damage just taken" chip, outlined damage numbers.
+- **Fixed on the way:** quest rewards said "¥" for Treasure (¥ is in-battle yen only).
+- **Verified:** new-player flow on a fresh save, smallest phone: the first tower comes 21.5 s after the Awakening (19.9 s last time; the gap is tool time from the extra screenshots, since no step was added). Final checks: a full Pride Normal match with the starter deck (lost at the boss, report and first-loss line OK), then a win with the owner's deck (interrogation, report, back to the lobby). Console clean both times. Saved as version 638; published.
+
 ## 2026-12-05
 - **Faster, clearer first minutes:** the Awakening now ends with START TRAINING (or SKIP TRAINING), so new players go straight into the training round with no walk to the guide. The welcome talk is 2 lines and no longer plays hidden behind the Awakening. NEXT UP and the training report point at the first real battle (Pride) instead of the daily reward.
   - Measured on a fresh save, smallest phone size: the first tower is placed 15 s after the Awakening (was 57 s), and the first real run starts at 2.6 min (was 9.3 min).
